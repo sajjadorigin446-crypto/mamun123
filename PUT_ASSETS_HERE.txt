@@ -1,5 +1,0 @@
-Put your static game assets here (or inside dist/ when running Live Server):
-- player-car.glb
-- bgm.mp3
-- mamun.jpg
-- sw.js
